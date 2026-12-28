@@ -1,114 +1,66 @@
- # E-Commerce Website with React
- 
- ![E-Commerce Logo](insert_url_to_logo_here)
- 
- ## Table of Contents
- - [Description](#description)
- - [Features](#features)
- - [Screenshots](#screenshots)
- - [Technologies](#technologies)
- - [Prerequisites](#prerequisites)
- - [Installation](#installation)
- - [Usage](#usage)
- - [Demo](#demo)
- - [API Endpoints](#api-endpoints)
- - [Contributing](#contributing)
- - [Testing](#testing)
- - [License](#license)
- 
- ## Description
- This is a fully functional e-commerce website built with **React**, **Redux**, **React Router**, and other modern web technologies. It allows users to browse products, add them to their cart, place orders, and manage their profiles. The website includes an admin panel for managing products, orders, brands, categories, and more.
- 
- ### Key Features:
- - **User Authentication**: Login, registration, password reset functionalities.
- - **Product Browsing**: Users can view products by category or brand, and view detailed product pages.
- - **Shopping Cart**: Add products to the cart, update quantities, and proceed to checkout.
- - **Order Management**: Users can view past orders and track order status.
- - **Admin Panel**: Admins can manage products, brands, categories, orders, and coupons.
- - **Responsive Design**: The application is mobile-friendly and works across devices.
- 
- ## Features
- - **User Features**:
-   - User registration and login
-   - Browse and search for products by category or brand
-   - View product details with ratings and reviews
-   - Add products to the shopping cart and proceed to checkout
-   - Manage user profile and addresses
-   - View order history
-   - Add products to the wishlist
- - **Admin Features**:
-   - Add, update, or delete products
-   - Manage product categories, sub-categories, and brands
-   - View and manage orders
-   - Add and update coupons
-   - Manage users' details (admin access)
- 
- ## Screenshots
- Here are some screenshots of the application:
- - **Home Page**  
-   ![Home Page Screenshot](insert_screenshot_link_here)
- - **Product Listing Page**  
-   ![Product Listing Screenshot](insert_screenshot_link_here)
- - **Admin Dashboard**  
-   ![Admin Dashboard Screenshot](insert_screenshot_link_here)
- 
- ## Technologies
- This project was built using the following technologies:
- - **Frontend**:
-   - React
-   - React Router
-   - Redux for state management
-   - Bootstrap for UI components
-   - React Toastify for notifications
-   - Axios for API requests
-   - React Image Gallery for product image display
-   - React Paginate for pagination in product listings
-   - React Rating Stars Component for product ratings
- 
- - **Backend**: 
-   - Node.js with Express.js (assuming backend is being built with these technologies)
-   - MongoDB for data storage
-   - JWT (JSON Web Tokens) for user authentication
- 
- ## Prerequisites
- Before you begin, ensure you have met the following requirements:
- - **Node.js** and **npm** installed. You can download and install them from [here](https://nodejs.org/).
- - **Git** installed to clone the repository.
- - A **MongoDB** instance for the backend (if you are implementing the backend locally).
- 
- ## Installation
- 
- ### 1. Clone the repository:
-    ```bash
-    git clone https://github.com/AlbashengineerAhmed/Sure-Buy.git
- 
- ## Navigate to the project directory:
- 
- cd ecommerce
- 
- ## Install dependencies:
- 
- npm install
- 
- ## Usage
- 
- npm start
- 
- ## Demo
- You can view a live demo of the project [here](insert_demo_link_here).
- 
- ## Contributing
- 
- - Fork this repository.
- 
- - Create a new branch for your changes:
- 
-   git checkout -b new-feature
- 
- - Commit your changes:
- 
-   git commit -m "Added new feature"
- 
- - Push your changes:
- 
-   git push origin new-feature
+# E-Commerce Storefront & Admin Dashboard (React + Redux)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://e-commerce-redux-chi.vercel.app/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Redux](https://img.shields.io/badge/Redux-State_Management-764ABC?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-UI-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+
+> Arabic-first responsive e-commerce web application built with **React**, **Redux**, **React Router**, and **Axios** — featuring multi-criteria catalog filtering, cart & coupon synchronization, wishlist management, user profiles, and a role-based Admin CRUD dashboard powered by a live Node.js API.
+
+---
+
+## Live Links & Demo Credentials
+
+| Resource | URL |
+| :--- | :--- |
+| **Live Web App** | https://e-commerce-redux-chi.vercel.app/ |
+| **Backend API** | https://backend-ecommerce-test.vercel.app |
+
+### One-Click Demo Account (Built Into `/login`)
+
+| Role | Email | Password |
+| :--- | :--- | :--- |
+| **Demo Shopper** | `demo.shopper@ecommerce.com` | `Demo@123456` |
+
+---
+
+## Key Features
+
+- **Product Catalog & Smart Filters:** Browse products by category, brand, price range, and keyword search with Redux state caching.
+- **Cart, Coupons & Order Tracking:** Real-time shopping cart quantity updates, coupon discount code application, saved addresses, and checkout tracking.
+- **Wishlist & Verified Reviews:** Save favorite products and submit product ratings/comments.
+- **Role-Based Admin Dashboard:** Manage products, categories, subcategories, brands, coupons, and customer orders with protected admin routes.
+- **User Account Management:** Update personal profile details, shipping addresses, and passwords cleanly.
+
+---
+
+## Project Structure
+
+```text
+src/
+├── Api/baseURL.js         # Configured Axios instance
+├── Components/            # Admin, Auth, Cart, Checkout, Products, User & Utility UI
+├── hook/ & hooks/         # Custom business logic hooks (login, cart, filters, orders)
+├── Page/                  # Route-level pages (Home, Shop, Cart, Login, User, Admin)
+└── redux/                 # Actions, reducers, types & centralized store
+```
+
+---
+
+## Getting Started Locally
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/AlbashengineerAhmed/eCommerce-Redux.git
+cd eCommerce-Redux
+
+# 2. Install dependencies
+npm install
+
+# 3. Run development server
+npm start
+```
+
+---
+
+**Author:** [Ahmed Mohamed](https://github.com/AlbashengineerAhmed) · [Portfolio](https://portfolio-v2-mocha-three.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahmedmohamedabdelhamidali)

@@ -8,8 +8,8 @@ const LoginHook = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("demo.shopper@ecommerce.com");
+  const [password, setPassword] = useState("Demo@123456");
   const [loading, setLoading] = useState(true);
   const [isPress, setIsPress] = useState(false);
   const onChangeEmail = (e) => {
@@ -20,13 +20,17 @@ const LoginHook = () => {
     setPassword(e.target.value);
   };
 
-  const onSubmit = async () => {
+  const onSubmit = async (overrideEmail, overridePassword) => {
+    const targetEmail = typeof overrideEmail === "string" ? overrideEmail : email;
+    const targetPassword = typeof overridePassword === "string" ? overridePassword : password;
+    if (typeof overrideEmail === "string") setEmail(overrideEmail);
+    if (typeof overridePassword === "string") setPassword(overridePassword);
     setIsPress(true);
     setLoading(true);
     await dispatch(
       loginUser({
-        email,
-        password,
+        email: targetEmail,
+        password: targetPassword,
       })
     );
 

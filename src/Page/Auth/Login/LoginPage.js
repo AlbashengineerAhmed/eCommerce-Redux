@@ -61,6 +61,16 @@ export default function Login() {
             </button>
           </div>
 
+          <div className="form-group">
+            <button
+              className="btn btn-outline-primary btn-block"
+              type="button"
+              onClick={() => onSubmit("demo.shopper@ecommerce.com", "Demo@123456")}
+            >
+              دخول تجريبي سريع (حساب عميل)
+            </button>
+          </div>
+
           {/* Loading Spinner */}
           {isPress && loading && (
             <div className="text-center">
